@@ -34,7 +34,7 @@ author, commit_msg, branch, commit_hash = get_git_info()
 cr_number = read_cr_info()
 
 # === Config ===
-NGROK_URL = "https://harness-usecase1.onrender.com"
+NGROK_URL = "https://harness-usercase1.onrender.com"
 GITHUB_REPO_URL = "https://github.com/MiddlewareTalent/Harness_UseCase1.git"
 SMTP_SERVER = "smtp.gmail.com"
 SMTP_PORT = 587

@@ -10,7 +10,7 @@ PASSWORD = "rqob tobv xdeq pscr"  # App password
 TO_EMAIL = "Raviteja@middlewaretalents.com"
 
 # === ngrok URL ===
-NGROK_URL = "https://harness-usecase1.onrender.com"
+NGROK_URL = "https://harness-usercase1.onrender.com"
 schedule_link = f"{NGROK_URL}/schedule_form"
 
 # === Email Message ====
