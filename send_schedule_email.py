@@ -7,7 +7,7 @@ SMTP_SERVER = "smtp.gmail.com"
 SMTP_PORT = 587
 EMAIL = "eshwar.bashabathini88@gmail.com"
 PASSWORD = "rqob tobv xdeq pscr"  # App password
-TO_EMAIL = "Raviteja@middlewaretalents.com"
+TO_EMAIL = "eshwar@middlewaretalents.com"
 
 # === ngrok URL ===
 NGROK_URL = "https://harness-usercase1.onrender.com"
